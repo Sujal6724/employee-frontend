@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: #0a0c0f;
+    min-height: 100vh;
+    padding: 2rem;
+    color: #eaeef2;
+    line-height: 1.5;
+    position: relative;
+}
+
+/* subtle noise overlay */
+body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJmIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjc0IiBudW1PY3RhdmVzPSIzIiAvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbHRlcj0idXJsKCNmKSIgb3BhY2l0eT0iMC4wNCIgLz48L3N2Zz4=');
+    pointer-events: none;
+    opacity: 0.15;
+    z-index: 0;
+}
+
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+.neo-panel {
+    background: #14171c;
+    border-radius: 32px;
+    box-shadow: 0 25px 50px -12px rgba(0,0,0,0.8), 0 0 0 1px rgba(255,255,255,0.02) inset;
+    padding: 2.5rem;
+    backdrop-filter: blur(2px);
+    border: 1px solid rgba(255,255,255,0.03);
+}
+
+h1 {
+    font-weight: 400;
+    font-size: 2.4rem;
+    letter-spacing: -0.02em;
+    color: #ffffff;
+    margin-bottom: 0.2rem;
+}
+
+.subhead {
+    font-weight: 300;
+    color: #8f9eb5;
+    border-left: 3px solid #5fb9b0;
+    padding-left: 1.2rem;
+    margin-bottom: 2.5rem;
+    font-size: 1rem;
+}
+
+.stat-card {
+    background: linear-gradient(145deg, #1c2128, #151a21);
+    border-radius: 24px;
+    padding: 1.8rem 1rem;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+    border: 1px solid rgba(95,185,176,0.1);
+    transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+    border-color: rgba(95,185,176,0.4);
+    transform: translateY(-4px);
+    box-shadow: 0 18px 30px -8px #5fb9b020;
+}
+
+.stat-number {
+    font-size: 2.8rem;
+    font-weight: 500;
+    color: #ffffff;
+    line-height: 1;
+    margin-bottom: 0.4rem;
+}
+
+.stat-label {
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: #8f9eb5;
+    font-weight: 400;
+}
+
+.btn-primary {
+    background: #5fb9b0;
+    border: none;
+    padding: 0.7rem 2rem;
+    border-radius: 40px;
+    font-weight: 500;
+    font-size: 0.95rem;
+    color: #0a0c0f;
+    transition: all 0.2s;
+    box-shadow: 0 2px 8px rgba(95,185,176,0.3);
+}
+
+.btn-primary:hover {
+    background: #7fcfc7;
+    transform: scale(1.02);
+    box-shadow: 0 12px 24px -8px #5fb9b0;
+}
+
+.btn-outline-secondary {
+    border: 1px solid #2f3640;
+    background: transparent;
+    color: #cbd5e0;
+    padding: 0.6rem 1.8rem;
+    border-radius: 40px;
+    font-weight: 400;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-outline-secondary:hover {
+    background: #1f262e;
+    border-color: #5fb9b0;
+    color: #ffffff;
+}
+
+table {
+    border-collapse: separate;
+    border-spacing: 0 12px;
+    width: 100%;
+    color: #eaeef2 !important;
+}
+
+thead th {
+    font-weight: 500;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #6f7e95;
+    border: none !important;
+    padding: 0.5rem 0.5rem 1rem 0.5rem;
+    background: transparent;
+}
+
+tbody tr {
+    background: #1c2128;
+    border-radius: 20px;
+    box-shadow: 0 6px 14px rgba(0,0,0,0.4);
+    transition: all 0.2s;
+}
+
+tbody tr:hover {
+    background: #232a33;
+    box-shadow: 0 12px 28px -8px #5fb9b040;
+}
+
+td {
+    border: none !important;
+    padding: 1.2rem 0.8rem !important;
+    vertical-align: middle;
+}
+
+td:first-child {
+    border-radius: 20px 0 0 20px;
+    padding-left: 1.5rem !important;
+}
+
+td:last-child {
+    border-radius: 0 20px 20px 0;
+    padding-right: 1.5rem !important;
+}
+
+.avatar-icon {
+    font-size: 2.2rem;
+    color: #5fb9b0;
+    opacity: 0.9;
+    margin-right: 12px;
+}
+
+.badge-active {
+    background: rgba(95,185,176,0.15);
+    color: #9de0d9;
+    padding: 0.35rem 1rem;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid rgba(95,185,176,0.3);
+}
+
+.badge-inactive {
+    background: rgba(120,130,150,0.15);
+    color: #9aa8b9;
+    padding: 0.35rem 1rem;
+    border-radius: 30px;
+    font-size: 0.8rem;
+    font-weight: 400;
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.action-btn {
+    width: 36px;
+    height: 36px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: #2a323d;
+    color: #cbd5e0;
+    transition: all 0.15s;
+    margin: 0 4px;
+    border: 1px solid #3a4450;
+    text-decoration: none;
+}
+
+.action-btn:hover {
+    background: #5fb9b0;
+    color: #0a0c0f;
+    border-color: #5fb9b0;
+    transform: translateY(-2px);
+}
+
+.search-box {
+    background: #1c2128;
+    border: 1px solid #2f3640;
+    border-radius: 40px;
+    padding: 0.7rem 1.5rem;
+    color: #ffffff;
+    width: 100%;
+    max-width: 280px;
+    font-size: 0.95rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+    transition: all 0.2s;
+}
+
+.search-box:focus {
+    outline: none;
+    border-color: #5fb9b0;
+    box-shadow: 0 0 0 3px rgba(95,185,176,0.2);
+}
+
+.search-box::placeholder {
+    color: #5f6f84;
+    font-weight: 300;
+}
+
+.form-control, .form-select {
+    background: #1c2128;
+    border: 1px solid #2f3640;
+    border-radius: 16px;
+    padding: 0.7rem 1rem;
+    color: #ffffff;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.form-control:focus, .form-select:focus {
+    border-color: #5fb9b0;
+    box-shadow: 0 0 0 3px rgba(95,185,176,0.2);
+    background: #232a33;
+    color: #ffffff;
+    outline: none;
+}
+
+.form-control::placeholder {
+    color: #5f6f84;
+}
+
+.form-label {
+    font-size: 0.9rem;
+    margin-bottom: 0.3rem;
+    color: #a0b3cc;
+}
+
+.form-check-input {
+    background: #1c2128;
+    border: 1px solid #3a4450;
+}
+
+.form-check-input:checked {
+    background: #5fb9b0;
+    border-color: #5fb9b0;
+}
+
+.fade-up {
+    animation: fadeUp 0.4s ease-out forwards;
+    opacity: 0;
+}
+
+@keyframes fadeUp {
+    0% { opacity: 0; transform: translateY(12px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+.delay-1 { animation-delay: 0.1s; }
+.delay-2 { animation-delay: 0.2s; }

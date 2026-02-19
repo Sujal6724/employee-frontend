@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Employee · NEO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container fade-up">
+        <div class="neo-panel">
+            <div class="text-center py-4">
+                <i class="fas fa-trash-alt fa-3x mb-4" style="color: #ef4444; opacity: 0.8;"></i>
+                <h3 style="font-weight: 400; color: #ffffff;">Remove Employee</h3>
+                <p class="text-muted" id="deleteMessage">Are you sure you want to delete <strong id="employeeName"></strong>? This action cannot be undone.</p>
+
+                <button onclick="confirmDelete()" class="btn btn-primary" style="background: #dc2626; border: none;">
+                    <i class="fas fa-trash me-2"></i>Yes, delete
+                </button>
+                <a href="index.html" class="btn btn-outline-secondary ms-3">
+                    <i class="fas fa-arrow-left me-2"></i>Cancel
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
